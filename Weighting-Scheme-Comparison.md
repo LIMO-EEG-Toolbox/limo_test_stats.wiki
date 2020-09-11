@@ -6,7 +6,9 @@ This function computes the type 1 error rate for a single channel (120 trials * 
 
 ![Figure 1. 10000 Monte Carlo simulations for an ANOVA design (1 channel 120 trials * 100 frames)](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/ANOVA_ols_wls_irls.jpg)
 
-![Figure 2. 10000 Monte Carlo simulations for an ANCOVA design (1 channel 120 trials * 100 frames)](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/ANCOVA_ols_wls_irls.jpg)
-# [limo_test_null.m]
+![Figure 2. 10000 Monte Carlo simulations for an ANCOVA design (1 channel 120 trials * 100 frames)](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/ANCOVA_ols_wls_irls.jpg)  
 
-This 
+# [limo_test_glmboot.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_glmboot.m)
+
+This functions takes H0 limo generated folder in and check the type 1 error cell-wise of the data in, returning avg and binomial ci, and making figures of density and convergence rate. Running this function on Wakeman and Henson (2015) data for OLS, WLS, and IRLS showed again that weighting schemes are a little conservative. This also allowed to confirm that subject-wise, 800 bootstraps are enough.
+
