@@ -3,7 +3,7 @@ These pages give you a little insight into how the statistics in LIMO MEEG work.
 # General Linear Model stuff
 
 - [limo_test_glm.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_glm.m) tests that all the 'basic' stats using Ordinary Least Squares (OLS) work; any change to the base code [limo_glm.m](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_glm.m) is tested against this. 
-- [limo_test_wglm.m]https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_wglm.m) validates weighting schemes compared to OLS, that is the Weighted Least Squares (WLS) and Iterative Reweighted Least Squares (IRLS) return the same error rates given null Gaussian data as input
+- [limo_test_wglm.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_wglm.m) validates weighting schemes compared to OLS, that is the Weighted Least Squares (WLS) and Iterative Reweighted Least Squares (IRLS) return the same error rates given null Gaussian data as input
 - [limo_test_glmboot.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_glmboot.m) validates the null results by computing the cell-wise error rate; given some LIMO processed data provided as input, it checks the corresponding null.
 
 # Robust statistics
