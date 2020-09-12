@@ -6,5 +6,4 @@ In a GLM, we fit a model (X) to the data (Y) such Y=XB+e. A simple and efficient
 
 When using weights, it is not obvious what the best solution is as the null should reflect the weighted data - this can be done using (and resampling with Y) the weights from the observed data or recomputing weights each time. Comparison of the two approaches showed that using the weights from the observed data is a little conservative but, on average, closer to the nominal level and this is therefore what is used in limo_glm_boot.
 
-
-Figure 1. Average error rate under the null using alternative computations for weights - the median error rate using fixed weights is [] and recomputing weights for each bootstrap is [].
+![Figure 1. Average error rate under the null using alternative computations for weights](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/Fixed_vsH0_weights.jpg)
