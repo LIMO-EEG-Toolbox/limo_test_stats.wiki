@@ -14,11 +14,11 @@ Figure 2. 10000 Monte Carlo simulations for an ANCOVA design (1 channel 120 tria
 # [limo_test_glmboot.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_glmboot.m)
 
 This functions takes H0 limo generated folder in and check the type 1 error cell-wise of the data in, returning avg and binomial ci, and making figures of density and convergence rate. Running this function on Wakeman and Henson (2015) data for OLS, WLS, and IRLS showed again that weighting schemes are a little conservative. This also allowed to confirm that subject-wise, 800 bootstraps are enough.
-
-XXX  
+ 
+![Figure 3. Type 1 error using OLS for H0 Wakeman and Henson 2015 data](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/H0_ols.jpg)  
 Figure 3. Type 1 error using OLS for H0 Wakeman and Henson 2015 data
 
-![Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/Fixed_weights.jpg)  
+![Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/H0_wls.jpg)  
 Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data
 
 XXX
