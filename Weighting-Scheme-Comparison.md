@@ -12,8 +12,10 @@ This function computes the type 1 error rate for a single channel (120 trials * 
 
 This functions takes H0 limo generated folder in and check the type 1 error cell-wise of the data in, returning avg and binomial ci, and making figures of density and convergence rate. Running this function on Wakeman and Henson (2015) data for OLS, WLS, and IRLS showed again that weighting schemes are a little conservative. This also allowed to confirm that subject-wise, 800 bootstraps are enough.
 
-[Figure 3. Type 1 error using OLS for H0 Wakeman and Henson 2015 data]
+![Figure 3. Type 1 error using OLS for H0 Wakeman and Henson 2015 data]  
+
 
 ![Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/Fixed_weights.jpg)  
 
-[Figure 5. Type 1 error using IRLS for H0 Wakeman and Henson 2015 data]
+
+![Figure 5. Type 1 error using IRLS for H0 Wakeman and Henson 2015 data]  
