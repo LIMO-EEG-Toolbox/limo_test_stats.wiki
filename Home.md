@@ -13,10 +13,7 @@ Extensive simulations were performed showing that weighting schemes provide good
 
 # Robust statistics
 
-Second-level analyses are performed using robust approaches. Here, those functions are tested in 3 different ways:  
-(1) using Gaussian null data, the error rate must be at the nominal level  
-(2) using Gaussian data and setting robustness to 0%, results must be the same as OLS based approaches  
-(3) adding outliers and using defaults (20% trimmed means), results should not be affected
+Second-level analyses are performed using robust approaches. Here, those functions are tested against ground truth examples - see [limo_test_robuststats.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_robuststats.m).
 
 
 
