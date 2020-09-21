@@ -6,7 +6,7 @@ When applied to MEEG data, mass-univariate WLS entails obtaining weights for eac
 2 - compute weights for each trial using both the Euclidean norm and the kurtosis weighted Euclidean norm between data points projected into the PCA (reduced) subspace.  
 3 - use these weights into the GLM.  
 
-# classifying trials
+# Classifying trials
 
 While the PCP method is used in the GLM to obtain weights and not to directly remove outliers, simulations were use to see how good it can detect outliers on ERP, ie those trials that will be weighted down in the GLM. Results show:  
 - good performance for white noise, alpha and gamma oscillations, i.e. classification stays on the top left hand corner of the [Receive Operating Characteritic](https://en.wikipedia.org/wiki/Receiver_operating_characteristic) space (figure 1).  
@@ -18,7 +18,7 @@ Figure 1. Classifiation of outlier trials for different coloured noisy trials (c
 ![Fig2](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/PCP_N1_roc.jpg)  
 Figure 2. Classification of outlier trials with lower (OSR = 0.5, 0.8) or higher (OST = 1.2, 1.5) N1 amplitudes than the ground truth.
 
-# PCP robustness
+# Robustness
 
 We characterized outlier influence in the GLM using [Pearson correlations](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient) relative to the 'clean' ERP (i.e. how much the weighted ERP correlated to the ground truth) and using the [Kolmogorov-Smirnov distance](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test) (the average distance between the weighted ERP correlated to the ground truth).  
 
