@@ -13,6 +13,11 @@ Extensive simulations were performed showing that weighting schemes provide good
 
 # Robust statistics
 
+First-level analyses are performed using either Ordinary Least Squares or Weighted Least Squares. In this latter case, outlying trials are weighted down. Simulations show that our method weights down trials with different dynamics.
+
+![Example of weighting](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/examples_WLS_IRLS.jpg)  
+_Example of how WLS differs from standard weighting - instead of point-wise amplitude differences, it separate trials with different dynamics._
+
 Second-level analyses are performed using robust approaches. Here, those functions are tested against ground truth examples - see [limo_test_robuststats.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_robuststats.m).
 
 
