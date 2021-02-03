@@ -1,5 +1,5 @@
 [Home](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/wiki)  
 [Defining outlier trials](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/wiki/Defining-outlier-trials-with-PCP)  
-[Weighting Scheme Comparison](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/wiki/Weighting-Scheme-Comparison)
+[Weighting Scheme Comparison](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/wiki/Weighting-Scheme-Comparison)  
 [IRLS performances](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/wiki/IRLS-testing)  
 [Bootrapping under the null](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/wiki/Bootstrapping-under-the-null)
