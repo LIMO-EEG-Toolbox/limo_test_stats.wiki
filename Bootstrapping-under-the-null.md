@@ -1,4 +1,4 @@
-LIMO tools, estimate the null distribution using bootstraps. This means that for a given statistical test, data are nullified and resampled, re-estimating each time the test statistics and p-values. From there, the different techniques to control the type 1 family-wise error rate can be used.
+LIMO tools estimate the null distribution using bootstraps. This means that for a given statistical test, data are nullified and resampled, re-estimating each time the test statistics and p-values. From there, the different techniques to control the type 1 family-wise error rate can be used.
 
 # [limo_glm_boot.m](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_glm_boot.m)
 
