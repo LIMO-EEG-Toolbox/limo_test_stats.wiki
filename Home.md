@@ -13,7 +13,7 @@ Extensive simulations were performed showing that weighting schemes provide good
 
 # Robust statistics
 
-First-level analyses are performed using either Ordinary Least Squares or Weighted Least Squares. In this latter case, outlying trials are weighted down. Simulations show that our method weights down trials with different dynamics.
+First-level analyses are performed using either Ordinary Least Squares or Weighted Least Squares. In this latter case, outlying trials are weighted down. Simulations show that our method weights down trials with different dynamics, here in red, those trials with low weights, compared to the 'good' (high weights) trials in black.
 
 ![Example of weighting](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/examples_WLS_IRLS.jpg)  
 _Example of how WLS differs from standard weighting - instead of point-wise amplitude differences, it separate trials with different dynamics._
