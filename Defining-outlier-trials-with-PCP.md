@@ -30,9 +30,15 @@ Figure 3. Person correlations of [Ordinary Least Squares](https://en.wikipedia.o
 
 ![Fig5](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/PCP_robustness2.jpg)
 ![Fig6](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/PCP_robustness4.jpg)
-Figure 3. Kolmogorov-Smirnov distance of [Ordinary Least Squares](https://en.wikipedia.org/wiki/Ordinary_least_squares) (no weights - in blue), [Weighted Least Squares](https://en.wikipedia.org/wiki/Weighted_least_squares) (one weight per trial - in purple) and [Iterative Reweighted Least Squares](https://en.wikipedia.org/wiki/Iteratively_reweighted_least_squares) (weights for every data points - in red) ERPS relative to the ground truth.
+Figure 3. Kolmogorov-Smirnov distances of [Ordinary Least Squares](https://en.wikipedia.org/wiki/Ordinary_least_squares) (no weights - in blue), [Weighted Least Squares](https://en.wikipedia.org/wiki/Weighted_least_squares) (one weight per trial - in purple) and [Iterative Reweighted Least Squares](https://en.wikipedia.org/wiki/Iteratively_reweighted_least_squares) (weights for every data points - in red) ERPS relative to the ground truth.
 
- 
+# Optimizing the experiment: trials vs. sampling rate
 
+Because WLS relies on a PCA, it is recommended to have more trials than data point - it is also a necessity when it comes to statistical power, as a high number of trials will increase the accuracy of parameter estimates and, if a true effect exists across subjects, should decrease inter-subjects variance.
+
+Simulation show 1) more trials than time or frequency frames is better 2) downsampling gives good, even maybe even better, results 3) low sampling rate and a high percentage of outliers do not perform well. This has led us to have downsampling by 2 as default behaviour if there are not enough trials - and if that not enough, to use PCA on ill-conditioned data.
+
+![Fig6](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/blob/master/figures/PCP_limits.jpg)
+Figure 4. Effects of the number of trials (xaxis: number of trials / number of time frames) and sampling (1000Hz blue, 500Hz pink, 250Hz orange) on MCC
 
 
