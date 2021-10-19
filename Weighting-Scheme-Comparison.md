@@ -1,4 +1,4 @@
-Two different analyses were performed to ensure using WLS or IRLS gives you the right inferential results.
+Two different analyses were performed to ensure that WLS or IRLS gives you the right inferential results.
 
 # [limo_test_wglm.m](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/limo_test_wglm.m)  
 
