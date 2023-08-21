@@ -27,5 +27,3 @@ Figure 3. Type 1 error using OLS for H0 Wakeman and Henson 2015 data. Individual
 ![Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data](https://github.com/LIMO-EEG-Toolbox/limo_unit_testing/blob/master/figures/H0_wls.jpg)  
 Figure 4. Type 1 error using WLS for H0 Wakeman and Henson 2015 data. Individual mean values ranged from 0.039 to 0.069 for maximum statistics (across subject average 0.053) and 0.044 to 0.07 for spatial-temporal clustering (across subject average 0.051).  
 
-[Sorry recomputing stuff - super slow]   
-Figure 5. Type 1 error using IRLS for H0 Wakeman and Henson 2015 data.
